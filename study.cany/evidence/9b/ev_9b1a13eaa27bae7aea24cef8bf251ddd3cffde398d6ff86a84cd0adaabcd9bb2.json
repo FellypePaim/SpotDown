@@ -1,0 +1,65 @@
+{
+  "id": "ev_9b1a13eaa27bae7aea24cef8bf251ddd3cffde398d6ff86a84cd0adaabcd9bb2",
+  "subject": {
+    "kind": "website",
+    "name": "https://spotidown.co/en16"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://spotidown.co/en16",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/159.0.8154.113",
+    "dialogs": [],
+    "facts": {
+      "elements": 106,
+      "forms": 0,
+      "height": 2729,
+      "images": 3,
+      "lang": "",
+      "links": 5,
+      "ready": "complete",
+      "title": "Spotify Downloader - Download Spotify tracks, playlists & albums as MP3",
+      "url": "https://spotidown.co/en16",
+      "width": 1432
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Spotify Downloader - Download Spotify tracks, playlists & albums as MP3",
+    "url": "https://spotidown.co/en16"
+  },
+  "summary": "Opened https://spotidown.co/en16: \"Spotify Downloader - Download Spotify tracks, playlists & albums as MP3\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://spotidown.co/en16"
+    }
+  ],
+  "links": []
+}

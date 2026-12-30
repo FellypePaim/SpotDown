@@ -1,0 +1,17 @@
+# Cache local: sessão do Spotify, metadados e MP3 baixados
+# (não vai para o GitHub — apagar é seguro, só pede login de novo)
+.cache/
+
+# Dependências (o projeto não usa nenhuma, mas evita surpresa)
+node_modules/
+
+# Logs e temporários
+*.log
+npm-debug.log*
+*.tmp
+.env
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini

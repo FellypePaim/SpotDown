@@ -1,0 +1,13 @@
+{
+  "name": "spotdown",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpotDown - baixe faixas, playlists e albuns do Spotify em MP3 320kbps (sem captcha, sem donate; usa sua conta Spotify Premium).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

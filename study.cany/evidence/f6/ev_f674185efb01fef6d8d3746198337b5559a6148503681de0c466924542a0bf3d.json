@@ -1,0 +1,89 @@
+{
+  "id": "ev_f674185efb01fef6d8d3746198337b5559a6148503681de0c466924542a0bf3d",
+  "subject": {
+    "kind": "browser",
+    "name": "http://127.0.0.1:9222"
+  },
+  "operation": "web_pages_list",
+  "params": {
+    "cdp_endpoint": "http://127.0.0.1:9222"
+  },
+  "result": {
+    "endpoint": "http://127.0.0.1:9222",
+    "product": "Chrome/159.0.8154.113",
+    "protocol_version": "1.3",
+    "targets": [
+      {
+        "has_debugger": true,
+        "id": "8C32F3B898EA7AC51DB11E4FFEA6A050",
+        "title": "about:blank",
+        "type": "page",
+        "url": "about:blank"
+      },
+      {
+        "has_debugger": true,
+        "id": "060567E34A1AB36B1B1228591B7A7812",
+        "title": "Pagamentos da Chrome Web Store",
+        "type": "background_page",
+        "url": "chrome-extension://nmmhkkegccagdldgiimedpiccmgmieda/_generated_background_page.html"
+      },
+      {
+        "has_debugger": true,
+        "id": "634FC67A0488DC4D793F9C16B7F0B7BA",
+        "title": "Omnibox Popup",
+        "type": "browser_ui",
+        "url": "chrome://omnibox-popup.top-chrome/"
+      },
+      {
+        "has_debugger": true,
+        "id": "0703CA9DBFCF8095FDDB100F846073B4",
+        "title": "Service Worker chrome-extension://nkeimhogjdpnpccoofpliimaahmaaome/thunk.js",
+        "type": "service_worker",
+        "url": "chrome-extension://nkeimhogjdpnpccoofpliimaahmaaome/thunk.js"
+      },
+      {
+        "has_debugger": true,
+        "id": "154451D8A166480F00476946C6313DA7",
+        "title": "Service Worker chrome-extension://admccjkmockfdflocgggjfgdacdodkdf/background.js",
+        "type": "service_worker",
+        "url": "chrome-extension://admccjkmockfdflocgggjfgdacdodkdf/background.js"
+      },
+      {
+        "has_debugger": true,
+        "id": "DB5573FDD1BBC1AFC82EDAF802A45FFA",
+        "title": "Service Worker chrome-extension://fignfifoniblkonapihmkfakmlgkbkcf/service_worker.js",
+        "type": "service_worker",
+        "url": "chrome-extension://fignfifoniblkonapihmkfakmlgkbkcf/service_worker.js"
+      },
+      {
+        "has_debugger": true,
+        "id": "6E36D273B03E2742AE796F830778CD13",
+        "title": "Service Worker chrome-extension://ghbmnnjooekpmoecnnnilnnbdlolhkhi/service_worker_bin_prod.js",
+        "type": "service_worker",
+        "url": "chrome-extension://ghbmnnjooekpmoecnnnilnnbdlolhkhi/service_worker_bin_prod.js"
+      }
+    ]
+  },
+  "summary": "7 target(s) at http://127.0.0.1:9222 (1 page(s)); Chrome/159.0.8154.113 1.3.",
+  "confidence": "observed",
+  "authority": "outside-service",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 7,
+    "total": 7
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:9222"
+    }
+  ],
+  "links": []
+}

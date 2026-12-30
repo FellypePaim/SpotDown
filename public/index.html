@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>SpotDown — Baixe músicas, playlists e álbuns do Spotify em MP3</title>
+	<meta name="description" content="Baixe faixas completas, playlists e álbuns do Spotify em MP3 320kbps usando sua conta Spotify. Grátis, sem anúncios e sem limite de downloads.">
+	<meta name="theme-color" content="#13171f">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="/main.css">
+</head>
+<body>
+	<header>
+		<a href="/" rel="noopener" class="site-header" title="SpotDown">
+			<img class="site-logo" src="/favicon.svg" alt="SpotDown Logo">
+			<div class="site-title">SPOTDOWN</div>
+		</a>
+	</header>
+	<main class="container">
+		<div class="app">
+			<h1>SpotDown</h1>
+			<p class="tagline">Baixe faixas, playlists e álbuns do Spotify em MP3 320kbps!</p>
+
+			<div class="auth-bar" id="auth-bar"></div>
+
+			<div class="input-container">
+				<input class="link" type="text" placeholder="Cole o link do Spotify..." spellcheck="false" autocomplete="off" aria-label="Link do Spotify">
+				<button class="search-btn" type="button">Buscar</button>
+			</div>
+
+			<div class="loader hidden" aria-live="polite">
+				<div class="status-icon spinner"></div>
+				<span class="status">Carregando...</span>
+			</div>
+
+			<div id="result"></div>
+		</div>
+		<section>
+			<h2>O que é?</h2>
+			<p>O SpotDown é uma ferramenta online para baixar suas músicas do Spotify em MP3 de alta qualidade (320kbps). Playlists e álbuns inteiros viram um único arquivo ZIP. Entre com sua conta Spotify Premium para baixar as faixas completas: cole o link, clique em Buscar e baixe.</p>
+			<p>Os MP3 já saem com as informações da faixa embutidas: capa do álbum, ano de lançamento, artistas e nome do álbum. Tudo de graça, sem plano premium e sem donate.</p>
+		</section>
+		<section>
+			<h2>Recursos:</h2>
+			<ul>
+				<li>Baixe a faixa completa de qualquer música do Spotify em MP3 320kbps.</li>
+				<li>Baixe playlists e álbuns inteiros em um único arquivo ZIP.</li>
+				<li>Arquivos MP3 com metadados completos: capa, ano, artistas e álbum.</li>
+				<li>Entre com sua conta Spotify Premium uma única vez e baixe sem limite de downloads.</li>
+				<li>Grátis: sem cadastro no SpotDown, sem donate e sem espera.</li>
+				<li>Funciona com links open.spotify.com, spotify.link e spotify.app.link.</li>
+			</ul>
+		</section>
+		<section>
+			<h2>Como usar?</h2>
+			<ol>
+				<li>Abra o Spotify (app ou site).</li>
+				<li>Encontre a faixa, o álbum ou a playlist que deseja baixar.</li>
+				<li>Clique nos "3 pontinhos" e escolha "Compartilhar" → "Copiar link".</li>
+				<li>Cole o link no campo acima e clique em "Buscar".</li>
+				<li>Aguarde o processamento: as faixas aparecem logo abaixo.</li>
+				<li>Clique em "Baixar (X MB)" em uma faixa, ou em "Baixar ZIP" para baixar a playlist inteira.</li>
+				<li>Pronto! Repita quantas vezes quiser.</li>
+			</ol>
+		</section>
+		<section>
+			<h2>Perguntas frequentes:</h2>
+			<h4>Preciso de uma conta no Spotify?</h4>
+			<p>Sim: para baixar a faixa completa, entre com sua conta Spotify Premium uma única vez. O SpotDown guarda apenas a sessão gerada pelo Spotify — sua senha não é salva.</p>
+
+			<h4>Qual é o formato do arquivo?</h4>
+			<p>Todos os áudios são MP3 a 320kbps, com capa e metadados embutidos. Playlists e álbuns são entregues em um arquivo ZIP.</p>
+
+			<h4>Consigo baixar playlists e álbuns?</h4>
+			<p>Sim — a playlist ou o álbum inteiro em um único ZIP, com um template configurável para os nomes dos arquivos.</p>
+
+			<h4>Existe algum limite?</h4>
+			<p>Não. Baixe quantas faixas quiser, de graça, sem espera.</p>
+
+			<h4>Quais links são aceitos?</h4>
+			<p>Links do Spotify nos seguintes formatos:</p>
+			<ul>
+				<li>https://open.spotify.com/</li>
+				<li>https://spotify.link/</li>
+				<li>https://spotify.app.link/</li>
+			</ul>
+		</section>
+	</main>
+	<footer class="container">
+		<small>
+			<a href="/contato">Contato</a> •
+			<a href="/privacidade">Política de Privacidade</a> •
+			<a href="/termos">Termos</a> •
+			<a href="/aviso-legal">Aviso legal</a>
+			<p>O SpotDown não é afiliado nem endossado pelo Spotify AB. O nome "Spotify" é usado apenas como referência. Todos os direitos sobre as músicas pertencem aos seus respectivos donos.</p>
+		</small>
+	</footer>
+	<script src="/vendor/jszip.min.js"></script>
+	<script src="/main.js"></script>
+</body>
+</html>
