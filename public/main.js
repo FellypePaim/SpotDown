@@ -292,7 +292,7 @@
 				panel.setStatus('Cancelado');
 			} else if (e && e.rateLimited) {
 				panel.setError(true);
-				panel.setStatus('Spotify limitou os downloads. Saia e entre de novo (Sair → Entrar) e baixe outra vez.');
+				panel.setStatus('O Spotify limitou os downloads (429). Aguarde alguns segundos e clique em Baixar de novo — se continuar, faça Sair → Entrar no Spotify.');
 			} else {
 				panel.setError(true);
 				panel.setStatus('Erro: ' + ((e && e.message) || 'desconhecido'));
@@ -788,7 +788,7 @@
 			if (rateLimited) {
 				items.forEach(function (it) { if (it.panel) it.panel.setActive(false); });
 				pp.els.head.classList.remove('done');
-				pp.setStatus('Limite do Spotify: clique em Sair → Entrar e depois em Baixar de novo (o que já baixou fica pronto).', true);
+				pp.setStatus('Limite do Spotify: aguarde alguns segundos e clique em Baixar de novo — se continuar, faça Sair → Entrar (o que já baixou fica pronto).', true);
 				return;
 			}
 
@@ -963,6 +963,16 @@
 				stopPolling();
 				overlay.remove();
 				document.removeEventListener('keydown', onKey);
+				// Ao entrar de novo, some com o aviso antigo de limite do Spotify
+				if (ok) {
+					var quotas = document.querySelectorAll('.status.quota');
+					for (var qi = 0; qi < quotas.length; qi++) {
+						if (/Limite do Spotify/i.test(quotas[qi].textContent || '')) {
+							quotas[qi].textContent = '';
+							quotas[qi].classList.remove('wrap');
+						}
+					}
+				}
 				resolve(!!ok);
 			}
 			function onKey(e) { if (e.key === 'Escape') close(false); }

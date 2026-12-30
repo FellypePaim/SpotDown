@@ -215,8 +215,8 @@ Tudo que é gerado em tempo de execução fica em `.cache/` (ignorado pelo Git):
 
 | Problema | Causa / solução |
 |---|---|
-| **"Limite do Spotify"** (erro 429, barra laranja) | O Spotify limita rajadas de ~50–60 faixas por sessão. Clique em **Sair → Entrar** (aprovar o código de novo) e depois em **Baixar**; as faixas já baixadas vêm do cache. Baixe playlists grandes em 2 ou 3 partes. |
-| **Faixa com erro 403** ("re-listed under a new ID") | O Spotify relistou a faixa com outro ID. O servidor já tenta automaticamente IDs atuais cadastrados em `lib/track-aliases.js`; para uma faixa nova, ache o link atual no Spotify e adicione o par `'ID antigo': 'ID novo'` no arquivo, depois reinicie o servidor. |
+| **"Limite do Spotify"** (erro 429, barra laranja) | O Spotify limita rajadas (~50–60 faixas por sessão). O site espera ~20 s de 429 antes de avisar. Quando aparecer: aguarde alguns segundos e clique em **Baixar** de novo; se continuar, clique em **Sair → Entrar** (aprovar o código de novo) e depois em **Baixar** — as faixas já baixadas vêm do cache. Baixe playlists grandes em 2 ou 3 partes. |
+| **Faixa com erro 403** ("re-listed under a new ID") | O Spotify recusou a faixa em todos os formatos. Se for **relistada** (ganhou outro ID), o servidor já tenta automaticamente o ID atual cadastrado em `lib/track-aliases.js` (para uma faixa nova, ache o link atual no Spotify e adicione o par `'ID antigo': 'ID novo'` no arquivo, depois reinicie o servidor). Se for **indisponível no seu país** (`COUNTRY_RESTRICTED`), não há como baixar: o ZIP pula a faixa e continua com as outras. |
 | **"ffmpeg não encontrado"** | Instale o ffmpeg e reabra o terminal, ou defina `SPOTDOWN_FFMPEG` com o caminho completo. |
 | **"SpotiRip não encontrado"** | Confirme que `tools/spotirip/spotirip-lossless-windows-amd64/spotirip-lossless.exe` existe ou defina `SPOTDOWN_SPOTIRIP` com o caminho do executável do seu sistema. |
 | **Sessão expirou / pede login de novo** | Clique em **Entrar com o Spotify** e aprove o novo código. |
