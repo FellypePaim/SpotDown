@@ -38,6 +38,13 @@ Clone funcional do https://spotidown.co/ chamado **SpotDown** em `C:\Users\Pioi\
 - **Segundo episódio de 429 (30/12 19:23–19:44)**: com a sessão nova, o ZIP antigo baixou ~50 faixas em ~2 min (rápido porque o FLAC é recusado e cai em OGG 320) e limitou de novo; 12 min depois ainda passaram 9 faixas da playlist "ELETRONEJO 2027" (`2r27gBuw9AvGGbx0RRC54O`, 74 faixas, Parte 1 = 1–37) antes de limitar outra vez — ou seja, o limite vem com rajadas (~50–60 licenças por sessão/janela) e re-login reseta na hora. Re-login feito 19:43 (device `cc6e7271...`); 3 processos presos mortos e o ZIP (Parte 1) retomou e baixou até 28/37; parou porque o usuário cancelou/recarregou. Faltam 8 faixas da Parte 1 (fora a 1G8f… que testei). Sessão de 19:43 já usou ~9 licenças (sobra ~50 → Parte 2 inteira deve caber).
 - Cache `.cache/audio-full`: 53 MP3 (~468 MB) antes do episódio; crescendo com o ZIP retomado do usuário. Refazer ZIP depois usa o cache instantaneamente.
 
+## Publicação no GitHub (30/12)
+- Repositório **público**: https://github.com/FellypePaim/SpotDown (branch `main`, commit inicial `625b5ff`, 70 arquivos).
+- `.gitignore` exclui `.cache/` (sessão do Spotify, 175 MP3 e metadados **não** vão para o repo), `node_modules/`, logs e temporários. O binário do SpotiRip (20 MB) e `public/vendor/jszip.min.js` estão versionados para funcionar out-of-the-box no Windows.
+- **`INSTALACAO.md`**: guia completo (baixar por clone/ZIP, instalar Node 18+ e ffmpeg, conta Premium, `node server.js`, login por código, uso, variáveis de ambiente, onde ficam os arquivos, problemas comuns, atualizar). O `README.md` aponta para ele.
+- Usuário Spotify removido dos docs públicos (continua só em `.cache/spotirip/account.json`).
+- `git config` local do repo: `FellypePaim <6247315+FellypePaim@users.noreply.github.com>` (global vazio). Publicar atualizações: `git add -A; git commit -m "..."; git push` (gh autenticado como FellypePaim).
+
 ## Pendências / manutenção
 - (Opcional) Aviso na UI quando o ZIP estiver parado em 429 / sugerir "Sair e entrar de novo" para resetar; hoje já detecta 429 em ~5 s e mostra "Limite do Spotify: clique em Sair → Entrar...".
 - (Opcional) `lib/track-aliases.js`: mapa manual de faixas relistadas (403 em todos os formatos). Se outra playlist tiver faixa com "Spotify refused the license for every available format ... re-listed under a new ID", achar o ID atual na web e adicionar. Já inclui as 3 da playlist ELETRONEJO 2027 (3K0W→1wGh, 3BUks→2P6p, 5gync→1tfv); servidor testado via API: as 3 baixaram (200, ~10–13 s cada) com tags/capa corretas; playlist 74/74 em cache (total 175 MP3).

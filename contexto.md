@@ -22,6 +22,11 @@ Estado atual: baixa a **faixa completa** direto do Spotify com login do usuário
 - Soloist (oficial): toca em tempo real no dispositivo (ruim p/ baixar) e exige API key + build expira em 90 dias.
 - **Rate limit (HTTP 429 em `/playplay/v1/key/...`)**: rajadas/muita concorrência (ex.: ~50 faixas em 2 min) fazem o Spotify negar as licenças — o SpotiRip fica parado após "Signed in as" retentando (issue #4 do SpotiRip-Lossless). **Solução rápida: refazer o login** ("Sair" → "Entrar" pelo código) — credenciais/dispositivo novos liberam o 429 na hora (comprovado 3× em 30/12: 19:07 device `58e945ad...`; 19:43 device `cc6e7271...`; sessão antiga original em `.cache/spotirip/credentials.old-429.json`). Sem refazer login, esperar ~1 h ou mais. O limite volta após ~50–60 faixas numa sessão/janela — manter 3 downloads simultâneos e baixar em partes/seleção; enquanto em 429, o site agora detecta em ~5 s (log do SpotiRip), para o ZIP e mostra "Limite do Spotify: clique em Sair → Entrar...". Abort do request mata o SpotiRip.
 
+## Publicação (GitHub)
+- Repo público: https://github.com/FellypePaim/SpotDown (branch `main`; remoto `origin`). `.gitignore` ignora `.cache/` (sessão/MP3 ficam só locais); SpotiRip exe e JSZip versionados.
+- `INSTALACAO.md` = guia de instalação/uso para iniciantes (Node 18+, ffmpeg, conta Premium, `node server.js`, login, uso, variáveis, troubleshooting). `README.md` = visão geral + referência técnica.
+- Para atualizar: `git add -A; git commit -m "..."; git push` (gh CLI autenticado como FellypePaim; config local do repo já definida).
+
 ## Convenções
 - Responder em pt-BR.
 - Ao final de entregas relevantes, atualizar `STATE.md` e este `contexto.md`.
