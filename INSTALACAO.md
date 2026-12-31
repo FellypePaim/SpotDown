@@ -113,6 +113,8 @@ ou, equivalentemente:
 npm start
 ```
 
+**No Windows também dá para só dar dois cliques em `iniciar.bat`** (na pasta do projeto): ele confere o Node, sobe o servidor e abre o navegador em `http://127.0.0.1:3000` sozinho. A janela preta que abrir é o servidor — deixe-a aberta enquanto usar; para parar, feche a janela ou aperte `Ctrl+C`.
+
 Deve aparecer:
 
 ```

@@ -16,6 +16,8 @@ cd SpotDown
 node server.js
 ```
 
+Ou, no Windows, dê **dois cliques em `iniciar.bat`** (ele abre o servidor e o navegador em `http://127.0.0.1:3000`).
+
 Abra `http://127.0.0.1:3000`. Também dá para abrir com um link direto: `http://127.0.0.1:3000/?url=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F...`
 
 > **Novo por aqui?** O passo a passo completo (baixar, instalar Node/ffmpeg, configurar, login e solução de problemas) está em **[INSTALACAO.md](INSTALACAO.md)**.

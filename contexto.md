@@ -5,7 +5,7 @@ Clone do **spotidown.co** (Spotify → MP3/ZIP) chamado **SpotDown**, em `C:\Use
 Estado atual: baixa a **faixa completa** direto do Spotify com login do usuário (SpotiRip Lossless), converte para MP3 320kbps com tags + capa; playlists/álbuns viram ZIP no cliente. Ver `README.md` e `STATE.md`.
 
 ## Como rodar
-`node server.js` → `http://127.0.0.1:3000`. Requer Node 18+, ffmpeg no PATH, conta Spotify Premium logada pelo modal do site (código `https://spotify.com/pair?code=XXXX`).
+`node server.js` → `http://127.0.0.1:3000` (no Windows: duplo clique em `iniciar.bat` — sobe o servidor e abre o navegador). Requer Node 18+, ffmpeg no PATH, conta Spotify Premium logada pelo modal do site (código `https://spotify.com/pair?code=XXXX`).
 
 ## Arquitetura
 - `server.js` — HTTP puro sem deps: estáticos (`no-cache` p/ html/js/css), `/api/search?url=`, `/api/audio/:id` (Range/CORS; `401 needLogin` sem sessão), `/api/cover?url=`, `/api/auth/status`, `/api/auth/logout` (POST), `/api/auth/oauth/start` (POST), `/api/auth/oauth/status` (GET).

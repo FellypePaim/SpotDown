@@ -47,6 +47,9 @@ Clone funcional do https://spotidown.co/ chamado **SpotDown** em `C:\Users\Pioi\
 - **Aprendizados 429**: com `ogg320` a sessão baixou ~60 faixas antes de limitar; o 429 é passageiro (retries do SpotiRip resolvem em 5–20 s) e pode persistir > 3,5 min quando saturado; re-login (device novo) liberou na hora às 20:45:51 (device `761ba6e1...`): baixou 8 faixas em ~2 min (sequencial). Evitar 3 em paralelo com relistadas.
 - **Processos**: há outro `node server.js` de outro projeto (`cmd /c node server.js >> painel.log`, porta 8090) — matar só o dono da porta 3000 (`Get-NetTCPConnection -LocalPort 3000`), não por regex de CommandLine.
 
+## 31/12
+- **`iniciar.bat`** na raiz do projeto (Windows): duplo clique → `cd` para a própria pasta, confere se `node` está no PATH (e avisa se faltar `ffmpeg`), sobe `node server.js` na janela e abre o navegador em `http://127.0.0.1:3000` após ~1,2 s (PowerShell oculto; `2>nul`). Ao encerrar o servidor, dá `pause`. Testado: servidor subiu pela porta 3000 (HTTP 200, `loggedIn:true`). Documentado no `README.md` e `INSTALACAO.md`.
+
 ## Publicação no GitHub (30/12)
 - Repositório **público**: https://github.com/FellypePaim/SpotDown (branch `main`, commit inicial `625b5ff`, 70 arquivos).
 - `.gitignore` exclui `.cache/` (sessão do Spotify, 175 MP3 e metadados **não** vão para o repo), `node_modules/`, logs e temporários. O binário do SpotiRip (20 MB) e `public/vendor/jszip.min.js` estão versionados para funcionar out-of-the-box no Windows.
