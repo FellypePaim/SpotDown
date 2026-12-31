@@ -48,6 +48,7 @@ Clone funcional do https://spotidown.co/ chamado **SpotDown** em `C:\Users\Pioi\
 - **Processos**: há outro `node server.js` de outro projeto (`cmd /c node server.js >> painel.log`, porta 8090) — matar só o dono da porta 3000 (`Get-NetTCPConnection -LocalPort 3000`), não por regex de CommandLine.
 
 ## 31/12
+- `PROJECT_MAP.md` (31/12): mapa técnico gerado via skill `project-brain` (`/map`) — stack, árvore, fluxo, rotas, integrações, arquivos críticos, env e armadilhas (Serena: `get_symbols_overview` + `search_for_pattern`, sem leitura de arquivos inteiros).
 - **`iniciar.bat`** na raiz do projeto (Windows): duplo clique → `cd` para a própria pasta, confere se `node` está no PATH (e avisa se faltar `ffmpeg`), sobe `node server.js` na janela e abre o navegador em `http://127.0.0.1:3000` após ~1,2 s (PowerShell oculto; `2>nul`). Ao encerrar o servidor, dá `pause`. Testado: servidor subiu pela porta 3000 (HTTP 200, `loggedIn:true`). Documentado no `README.md` e `INSTALACAO.md`.
 
 ## Publicação no GitHub (30/12)
